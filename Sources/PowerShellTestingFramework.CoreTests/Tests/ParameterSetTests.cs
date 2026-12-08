@@ -3,7 +3,6 @@ using System.Management.Automation;
 using PowerShellTestingFramework.Components;
 using PowerShellTestingFramework.Tests.Cmdlets;
 using Xunit;
-using Xunit.Abstractions;
 
 namespace PowerShellTestingFramework.Tests.Tests
 {

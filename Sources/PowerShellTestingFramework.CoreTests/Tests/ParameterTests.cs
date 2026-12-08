@@ -8,7 +8,6 @@ using System.Text;
 using System.Threading.Tasks;
 using PowerShellTestingFramework.Tests.Cmdlets;
 using Xunit;
-using Xunit.Abstractions;
 
 namespace PowerShellTestingFramework.Tests.Tests
 {

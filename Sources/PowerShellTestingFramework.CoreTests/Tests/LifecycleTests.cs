@@ -1,7 +1,6 @@
 ﻿using PowerShellSampleComponents.Tests.Cmdlets;
 using PowerShellTestingFramework.Components;
 using Xunit;
-using Xunit.Abstractions;
 
 namespace PowerShellTestingFramework.Test.Tests
 {

@@ -7,7 +7,6 @@ using System.Management.Automation.Host;
 using System.Management.Automation.Runspaces;
 using PowerShellTestingFramework.Components;
 using Xunit;
-using Xunit.Abstractions;
 
 namespace PowerShellTestingFramework.Test.Tests
 {

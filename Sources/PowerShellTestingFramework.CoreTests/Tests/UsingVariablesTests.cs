@@ -6,7 +6,6 @@ using System.Text;
 using System.Threading.Tasks;
 using PowerShellTestingFramework.Components;
 using Xunit;
-using Xunit.Abstractions;
 
 namespace PowerShellTestingFramework.Test.Tests
 {
